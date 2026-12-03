@@ -1,0 +1,8 @@
+# Hardened sshd_config (after remediation)
+Port 22
+PermitRootLogin no
+PasswordAuthentication no
+PermitEmptyPasswords no
+MaxAuthTries 3
+LoginGraceTime 30
+X11Forwarding no

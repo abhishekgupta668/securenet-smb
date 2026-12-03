@@ -1,0 +1,23 @@
+Nov 14 01:05:12 bastion01 sshd[4101]: Accepted publickey for alice from 192.168.1.20 port 51122 ssh2
+Nov 14 01:40:03 bastion01 sshd[4102]: Failed password for alice from 192.168.1.20 port 51140 ssh2
+Nov 14 01:40:09 bastion01 sshd[4103]: Accepted password for alice from 192.168.1.20 port 51141 ssh2
+Nov 14 02:10:07 bastion01 sshd[4104]: Failed password for root from 203.0.113.45 port 40000 ssh2
+Nov 14 02:10:14 bastion01 sshd[4105]: Failed password for admin from 203.0.113.45 port 40001 ssh2
+Nov 14 02:10:21 bastion01 sshd[4106]: Failed password for root from 203.0.113.45 port 40002 ssh2
+Nov 14 02:10:28 bastion01 sshd[4107]: Failed password for invalid user ubuntu from 203.0.113.45 port 40003 ssh2
+Nov 14 02:10:35 bastion01 sshd[4108]: Failed password for root from 203.0.113.45 port 40004 ssh2
+Nov 14 02:10:42 bastion01 sshd[4109]: Failed password for backup from 203.0.113.45 port 40005 ssh2
+Nov 14 02:10:49 bastion01 sshd[4110]: Failed password for admin from 203.0.113.45 port 40006 ssh2
+Nov 14 02:10:56 bastion01 sshd[4111]: Failed password for root from 203.0.113.45 port 40007 ssh2
+Nov 14 02:11:03 bastion01 sshd[4112]: Failed password for invalid user test from 203.0.113.45 port 40008 ssh2
+Nov 14 02:11:10 bastion01 sshd[4113]: Failed password for root from 203.0.113.45 port 40009 ssh2
+Nov 14 02:11:17 bastion01 sshd[4114]: Failed password for backup from 203.0.113.45 port 40010 ssh2
+Nov 14 02:11:24 bastion01 sshd[4115]: Failed password for backup from 203.0.113.45 port 40011 ssh2
+Nov 14 02:11:35 bastion01 sshd[4116]: Accepted password for backup from 203.0.113.45 port 40020 ssh2
+Nov 14 03:02:40 bastion01 sshd[4117]: Failed password for alice from 198.51.100.23 port 52000 ssh2
+Nov 14 03:03:20 bastion01 sshd[4118]: Failed password for bob from 198.51.100.23 port 52001 ssh2
+Nov 14 03:04:00 bastion01 sshd[4119]: Failed password for carol from 198.51.100.23 port 52002 ssh2
+Nov 14 03:04:40 bastion01 sshd[4120]: Failed password for dave from 198.51.100.23 port 52003 ssh2
+Nov 14 03:05:20 bastion01 sshd[4121]: Failed password for erin from 198.51.100.23 port 52004 ssh2
+Nov 14 03:06:00 bastion01 sshd[4122]: Failed password for frank from 198.51.100.23 port 52005 ssh2
+Nov 14 03:06:40 bastion01 sshd[4123]: Failed password for admin from 198.51.100.23 port 52006 ssh2

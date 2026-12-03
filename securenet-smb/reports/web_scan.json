@@ -1,0 +1,63 @@
+[
+  {
+    "label": "demo-app BEFORE",
+    "target": "http://127.0.0.1:8081",
+    "findings": [
+      {
+        "id": "WEB-1",
+        "severity": "Medium",
+        "title": "Missing security headers",
+        "detail": "Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Referrer-Policy"
+      },
+      {
+        "id": "WEB-2",
+        "severity": "Low",
+        "title": "Server banner discloses version",
+        "detail": "DemoShop/1.0.3 (Python)"
+      },
+      {
+        "id": "WEB-3",
+        "severity": "Medium",
+        "title": "Session cookie missing HttpOnly/SameSite",
+        "detail": "session=abc123"
+      },
+      {
+        "id": "WEB-4",
+        "severity": "High",
+        "title": "Sensitive path publicly accessible",
+        "detail": "/backup.zip"
+      },
+      {
+        "id": "WEB-4",
+        "severity": "High",
+        "title": "Sensitive path publicly accessible",
+        "detail": "/config.bak"
+      },
+      {
+        "id": "WEB-4",
+        "severity": "High",
+        "title": "Sensitive path publicly accessible",
+        "detail": "/admin"
+      },
+      {
+        "id": "WEB-5",
+        "severity": "High",
+        "title": "Reflected input not encoded (XSS indicator)",
+        "detail": "/search?q= reflects HTML unescaped"
+      },
+      {
+        "id": "WEB-6",
+        "severity": "Critical",
+        "title": "SQL error disclosure (injection indicator)",
+        "detail": "Database error: unrecognized token: \"'\""
+      }
+    ],
+    "risk_points": 41
+  },
+  {
+    "label": "demo-app AFTER",
+    "target": "http://127.0.0.1:8082",
+    "findings": [],
+    "risk_points": 0
+  }
+]

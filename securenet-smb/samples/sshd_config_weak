@@ -1,0 +1,7 @@
+# Weak sshd_config found on the bastion host (before hardening)
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+MaxAuthTries 10
+X11Forwarding yes

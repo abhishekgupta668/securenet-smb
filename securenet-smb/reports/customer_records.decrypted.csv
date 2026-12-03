@@ -1,0 +1,5 @@
+customer_id,name,email,card_last4
+1001,Test Customer One,customer1@example.com,4242
+1002,Test Customer Two,customer2@example.com,1111
+1003,Test Customer Three,customer3@example.com,0005
+# NOTE: fictional data generated for the capstone demo only

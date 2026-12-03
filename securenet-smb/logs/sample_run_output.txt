@@ -1,0 +1,64 @@
+
+================================================================
+ MODULE 1: THREAT MAPPING (STRIDE + risk scoring)
+================================================================
+ [Critical] risk=25  Edge Firewall/Router     Tampering: Default credentials / rule base altered
+ [Critical] risk=25  Edge Firewall/Router     Denial of Service: WAN flooding exhausts the link
+ [Critical] risk=25  Admin SSH Bastion        Spoofing: Brute force / credential stuffing against SSH
+ [Critical] risk=20  Company Web Shop         Tampering: Injection or defacement of the web app
+ [Critical] risk=20  Company Web Shop         Information Disclosure: Verbose errors, exposed backup files
+ [Critical] risk=20  Admin SSH Bastion        Elevation of Privilege: Root login enabled
+ ... 17 threats total -> {'Critical': 6, 'High': 2, 'Medium': 8, 'Low': 1}
+
+================================================================
+ MODULE 2: SYSTEM HARDENING AUDIT (before vs after)
+================================================================
+ SSH (before)               score= 29%  failed=['SSH-2', 'SSH-3', 'SSH-4', 'SSH-5', 'SSH-6']
+ SSH (after)                score=100%  failed=-
+ Password policy (before)   score=  0%  failed=['PWD-1', 'PWD-2', 'PWD-3', 'PWD-4', 'PWD-5', 'PWD-6']
+ Password policy (after)    score=100%  failed=-
+ Firewall (before)          score=  0%  failed=['FW-1', 'FW-2', 'FW-3', 'FW-4', 'FW-5']
+ Firewall (after)           score=100%  failed=-
+ Auto-remediated sshd_config re-audited: 100%
+
+================================================================
+ MODULE 3: ENCRYPTION & INTEGRITY
+================================================================
+ Encrypted  samples/customer_records.csv -> reports/customer_records.csv.enc (442 bytes)
+ Ciphertext starts with: b'SNSMB1#\xb3\xeb\xc0\x89\xf4\xb7\x96\xe9\xb1\xc8\x99>W\xf1J'
+ Round-trip decrypt matches original: True
+ Wrong passphrase: rejected
+ Tampered ciphertext (1 bit flipped): rejected
+ Password hash stored as: pbkdf2_sha256$310000$48ce7bdafaf875c510ba0...
+ verify(correct)=True  verify(wrong)=False
+ Integrity manifest built for 9 files
+ After simulated tampering, modified files detected: ['samples/customer_records.csv']
+
+================================================================
+ MODULE 4: WEB VULNERABILITY TESTING (localhost demo app)
+================================================================
+ demo-app BEFORE: 8 findings, risk points=41
+    WEB-1 [Medium  ] Missing security headers
+    WEB-2 [Low     ] Server banner discloses version
+    WEB-3 [Medium  ] Session cookie missing HttpOnly/SameSite
+    WEB-4 [High    ] Sensitive path publicly accessible
+    WEB-4 [High    ] Sensitive path publicly accessible
+    WEB-4 [High    ] Sensitive path publicly accessible
+    WEB-5 [High    ] Reflected input not encoded (XSS indicator)
+    WEB-6 [Critical] SQL error disclosure (injection indicator)
+ demo-app AFTER: 0 findings, risk points=0
+ Safety guard test: Refusing to scan example.com: only localhost targets are allowed
+
+================================================================
+ MODULE 5: INCIDENT DETECTION & RESPONSE
+================================================================
+ INC-2026-001 [Critical] Brute force from 203.0.113.45: 12 failures, compromised=backup
+ INC-2026-002 [High] Password spraying / user enumeration from 198.51.100.23: 7 failures, compromised=None
+ Blocklist -> reports/blocklist.txt ; report -> reports/incident_report.md
+
+================================================================
+ EVIDENCE LOG INTEGRITY
+================================================================
+ logs/evidence.jsonl: 34 entries, hash chain intact (ok=True)
+
+Done. See reports/ and logs/.

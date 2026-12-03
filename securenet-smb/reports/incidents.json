@@ -1,0 +1,46 @@
+[
+  {
+    "source_ip": "203.0.113.45",
+    "types": [
+      "Brute force"
+    ],
+    "failed_attempts": 12,
+    "peak_5min": 12,
+    "usernames": [
+      "admin",
+      "backup",
+      "root",
+      "test",
+      "ubuntu"
+    ],
+    "first_seen": "2026-11-14T02:10:07",
+    "last_seen": "2026-11-14T02:11:24",
+    "successful_login_after_failures": true,
+    "compromised_account": "backup",
+    "severity": "Critical",
+    "id": "INC-2026-001"
+  },
+  {
+    "source_ip": "198.51.100.23",
+    "types": [
+      "Password spraying / user enumeration"
+    ],
+    "failed_attempts": 7,
+    "peak_5min": 7,
+    "usernames": [
+      "admin",
+      "alice",
+      "bob",
+      "carol",
+      "dave",
+      "erin",
+      "frank"
+    ],
+    "first_seen": "2026-11-14T03:02:40",
+    "last_seen": "2026-11-14T03:06:40",
+    "successful_login_after_failures": false,
+    "compromised_account": null,
+    "severity": "High",
+    "id": "INC-2026-002"
+  }
+]

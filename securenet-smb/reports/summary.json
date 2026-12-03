@@ -1,0 +1,91 @@
+{
+  "threats": {
+    "total": 17,
+    "Critical": 6,
+    "High": 2,
+    "Medium": 8,
+    "Low": 1
+  },
+  "hardening": [
+    {
+      "label": "SSH (before)",
+      "score": 29,
+      "failed": [
+        "SSH-2",
+        "SSH-3",
+        "SSH-4",
+        "SSH-5",
+        "SSH-6"
+      ]
+    },
+    {
+      "label": "SSH (after)",
+      "score": 100,
+      "failed": []
+    },
+    {
+      "label": "Password policy (before)",
+      "score": 0,
+      "failed": [
+        "PWD-1",
+        "PWD-2",
+        "PWD-3",
+        "PWD-4",
+        "PWD-5",
+        "PWD-6"
+      ]
+    },
+    {
+      "label": "Password policy (after)",
+      "score": 100,
+      "failed": []
+    },
+    {
+      "label": "Firewall (before)",
+      "score": 0,
+      "failed": [
+        "FW-1",
+        "FW-2",
+        "FW-3",
+        "FW-4",
+        "FW-5"
+      ]
+    },
+    {
+      "label": "Firewall (after)",
+      "score": 100,
+      "failed": []
+    }
+  ],
+  "hardening_auto_remediation_score": 100,
+  "encryption": {
+    "roundtrip": true,
+    "wrong_passphrase": "rejected",
+    "tamper_detected": "rejected",
+    "integrity_violations_found": [
+      "samples/customer_records.csv"
+    ]
+  },
+  "web": {
+    "before": 41,
+    "after": 0,
+    "findings_before": 8,
+    "findings_after": 0
+  },
+  "incidents": [
+    {
+      "id": "INC-2026-001",
+      "ip": "203.0.113.45",
+      "severity": "Critical"
+    },
+    {
+      "id": "INC-2026-002",
+      "ip": "198.51.100.23",
+      "severity": "High"
+    }
+  ],
+  "evidence_log": {
+    "entries": 34,
+    "intact": true
+  }
+}

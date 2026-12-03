@@ -1,0 +1,11 @@
+{
+  "samples/auth.log": "b89a731d52ac223384ad55e0d9380d33bf9eee92833aebace77ba9f062ccf261",
+  "samples/customer_records.csv": "c23a1a4fae9a37531810c8ad0f2e64711ee6fb81e13271de4a4a16968054a423",
+  "samples/firewall_hardened.rules": "1193bebeec09fa005a6eaac7c460aa2ee36e80e0c8b633cf87a3afa2844ac02c",
+  "samples/firewall_weak.rules": "fac71c24ad33c192e5ee54dedb55bb75cad3293c7feda14c286597184cbd314e",
+  "samples/generate_auth_log.py": "05afa3b3e6256d0ce67f3e94affaa67b942477637469c9ba1cbe9d006324a96a",
+  "samples/password_policy_hardened.conf": "dd81d296dfe8407b5ece3607bfc487448b0427c89ad42389ece3302ac529b787",
+  "samples/password_policy_weak.conf": "ffeab8282f1d8d361e91b4654117ca01bf98347d09a4cd5ca71a263ad13bc354",
+  "samples/sshd_config_hardened": "5649bc256197692a589ac0ac11ebadc637f5b6b6a5d85fc60eeb11f46749e019",
+  "samples/sshd_config_weak": "74e51c4d5299475213dd87c7e7c7a8b856b42acd7627e8fc808d209d91c6042b"
+}

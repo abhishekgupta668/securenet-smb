@@ -1,0 +1,24 @@
+{
+  "organisation": "BrightMart Retail (fictional small business, 25 staff)",
+  "zones": {
+    "internet": "Untrusted public network",
+    "dmz": "Publicly reachable services",
+    "lan": "Staff internal network",
+    "guest_wifi": "Customer Wi-Fi, isolated from LAN",
+    "pos": "Point-of-sale segment"
+  },
+  "assets": [
+    {"id": "A1", "name": "Edge Firewall/Router", "type": "firewall", "zone": "internet", "criticality": 5, "exposure": 5, "services": ["443 VPN", "53 DNS"]},
+    {"id": "A2", "name": "Company Web Shop", "type": "web_server", "zone": "dmz", "criticality": 4, "exposure": 5, "services": ["80", "443"]},
+    {"id": "A3", "name": "Staff File Server", "type": "file_server", "zone": "lan", "criticality": 5, "exposure": 2, "services": ["445 SMB"]},
+    {"id": "A4", "name": "Admin SSH Bastion", "type": "ssh_server", "zone": "dmz", "criticality": 5, "exposure": 4, "services": ["22 SSH"]},
+    {"id": "A5", "name": "Staff Workstations (x20)", "type": "workstation", "zone": "lan", "criticality": 3, "exposure": 3, "services": ["email", "browser"]},
+    {"id": "A6", "name": "POS Terminals (x4)", "type": "pos", "zone": "pos", "criticality": 5, "exposure": 2, "services": ["card payments"]},
+    {"id": "A7", "name": "Guest Wi-Fi AP", "type": "wifi_ap", "zone": "guest_wifi", "criticality": 2, "exposure": 4, "services": ["WPA2/WPA3"]},
+    {"id": "A8", "name": "Backup NAS", "type": "backup", "zone": "lan", "criticality": 4, "exposure": 2, "services": ["rsync", "SMB"]}
+  ],
+  "links": [
+    ["internet", "A1"], ["A1", "A2"], ["A1", "A4"], ["A1", "A7"],
+    ["A1", "A3"], ["A1", "A5"], ["A1", "A6"], ["A3", "A8"]
+  ]
+}

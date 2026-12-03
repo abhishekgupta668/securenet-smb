@@ -1,0 +1,6 @@
+POLICY inbound ALLOW
+POLICY outbound ALLOW
+ALLOW tcp any 22
+ALLOW tcp any 3389
+ALLOW tcp any *
+LOGGING off

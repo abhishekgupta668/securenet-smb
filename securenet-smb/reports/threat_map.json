@@ -1,0 +1,189 @@
+[
+  {
+    "asset": "Edge Firewall/Router",
+    "zone": "internet",
+    "stride": "Tampering",
+    "threat": "Default credentials / rule base altered",
+    "likelihood": 5,
+    "impact": 5,
+    "risk": 25,
+    "rating": "Critical",
+    "mitigation": "Hardening baseline, patching, integrity monitoring"
+  },
+  {
+    "asset": "Edge Firewall/Router",
+    "zone": "internet",
+    "stride": "Denial of Service",
+    "threat": "WAN flooding exhausts the link",
+    "likelihood": 5,
+    "impact": 5,
+    "risk": 25,
+    "rating": "Critical",
+    "mitigation": "Rate limiting, upstream filtering, redundancy"
+  },
+  {
+    "asset": "Admin SSH Bastion",
+    "zone": "dmz",
+    "stride": "Spoofing",
+    "threat": "Brute force / credential stuffing against SSH",
+    "likelihood": 5,
+    "impact": 5,
+    "risk": 25,
+    "rating": "Critical",
+    "mitigation": "MFA, key-based auth, rate limiting, lockout"
+  },
+  {
+    "asset": "Company Web Shop",
+    "zone": "dmz",
+    "stride": "Tampering",
+    "threat": "Injection or defacement of the web app",
+    "likelihood": 5,
+    "impact": 4,
+    "risk": 20,
+    "rating": "Critical",
+    "mitigation": "Hardening baseline, patching, integrity monitoring"
+  },
+  {
+    "asset": "Company Web Shop",
+    "zone": "dmz",
+    "stride": "Information Disclosure",
+    "threat": "Verbose errors, exposed backup files",
+    "likelihood": 5,
+    "impact": 4,
+    "risk": 20,
+    "rating": "Critical",
+    "mitigation": "Encryption at rest/in transit, least privilege"
+  },
+  {
+    "asset": "Admin SSH Bastion",
+    "zone": "dmz",
+    "stride": "Elevation of Privilege",
+    "threat": "Root login enabled",
+    "likelihood": 4,
+    "impact": 5,
+    "risk": 20,
+    "rating": "Critical",
+    "mitigation": "Least privilege, network segmentation"
+  },
+  {
+    "asset": "Company Web Shop",
+    "zone": "dmz",
+    "stride": "Spoofing",
+    "threat": "Session hijacking via weak cookies",
+    "likelihood": 4,
+    "impact": 4,
+    "risk": 16,
+    "rating": "High",
+    "mitigation": "MFA, key-based auth, rate limiting, lockout"
+  },
+  {
+    "asset": "Staff Workstations (x20)",
+    "zone": "lan",
+    "stride": "Spoofing",
+    "threat": "Phishing leads to credential theft",
+    "likelihood": 4,
+    "impact": 3,
+    "risk": 12,
+    "rating": "High",
+    "mitigation": "MFA, key-based auth, rate limiting, lockout"
+  },
+  {
+    "asset": "Staff File Server",
+    "zone": "lan",
+    "stride": "Information Disclosure",
+    "threat": "Ransomware / data theft over SMB",
+    "likelihood": 2,
+    "impact": 5,
+    "risk": 10,
+    "rating": "Medium",
+    "mitigation": "Encryption at rest/in transit, least privilege"
+  },
+  {
+    "asset": "Staff File Server",
+    "zone": "lan",
+    "stride": "Elevation of Privilege",
+    "threat": "Over-permissive shares",
+    "likelihood": 2,
+    "impact": 5,
+    "risk": 10,
+    "rating": "Medium",
+    "mitigation": "Least privilege, network segmentation"
+  },
+  {
+    "asset": "POS Terminals (x4)",
+    "zone": "pos",
+    "stride": "Information Disclosure",
+    "threat": "Card data skimming (RAM scraper)",
+    "likelihood": 2,
+    "impact": 5,
+    "risk": 10,
+    "rating": "Medium",
+    "mitigation": "Encryption at rest/in transit, least privilege"
+  },
+  {
+    "asset": "Staff Workstations (x20)",
+    "zone": "lan",
+    "stride": "Tampering",
+    "threat": "Malware via unpatched software",
+    "likelihood": 3,
+    "impact": 3,
+    "risk": 9,
+    "rating": "Medium",
+    "mitigation": "Hardening baseline, patching, integrity monitoring"
+  },
+  {
+    "asset": "Guest Wi-Fi AP",
+    "zone": "guest_wifi",
+    "stride": "Spoofing",
+    "threat": "Evil-twin access point",
+    "likelihood": 4,
+    "impact": 2,
+    "risk": 8,
+    "rating": "Medium",
+    "mitigation": "MFA, key-based auth, rate limiting, lockout"
+  },
+  {
+    "asset": "Guest Wi-Fi AP",
+    "zone": "guest_wifi",
+    "stride": "Elevation of Privilege",
+    "threat": "Guest users pivot into LAN",
+    "likelihood": 4,
+    "impact": 2,
+    "risk": 8,
+    "rating": "Medium",
+    "mitigation": "Least privilege, network segmentation"
+  },
+  {
+    "asset": "Backup NAS",
+    "zone": "lan",
+    "stride": "Tampering",
+    "threat": "Backups encrypted or deleted by attacker",
+    "likelihood": 2,
+    "impact": 4,
+    "risk": 8,
+    "rating": "Medium",
+    "mitigation": "Hardening baseline, patching, integrity monitoring"
+  },
+  {
+    "asset": "Backup NAS",
+    "zone": "lan",
+    "stride": "Information Disclosure",
+    "threat": "Unencrypted backup media stolen",
+    "likelihood": 2,
+    "impact": 4,
+    "risk": 8,
+    "rating": "Medium",
+    "mitigation": "Encryption at rest/in transit, least privilege"
+  },
+  {
+    "asset": "POS Terminals (x4)",
+    "zone": "pos",
+    "stride": "Repudiation",
+    "threat": "No audit trail for transactions",
+    "likelihood": 1,
+    "impact": 5,
+    "risk": 5,
+    "rating": "Low",
+    "mitigation": "Centralised tamper-evident logging"
+  }
+]

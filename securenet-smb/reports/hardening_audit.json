@@ -1,0 +1,254 @@
+[
+  {
+    "kind": "sshd",
+    "file": "samples/sshd_config_weak",
+    "results": [
+      {
+        "id": "SSH-1",
+        "severity": "Critical",
+        "check": "Empty passwords are not permitted",
+        "passed": true
+      },
+      {
+        "id": "SSH-2",
+        "severity": "High",
+        "check": "Root login is disabled",
+        "passed": false
+      },
+      {
+        "id": "SSH-3",
+        "severity": "High",
+        "check": "Password authentication disabled (keys only)",
+        "passed": false
+      },
+      {
+        "id": "SSH-4",
+        "severity": "Medium",
+        "check": "MaxAuthTries <= 4",
+        "passed": false
+      },
+      {
+        "id": "SSH-5",
+        "severity": "Low",
+        "check": "LoginGraceTime <= 60 seconds",
+        "passed": false
+      },
+      {
+        "id": "SSH-6",
+        "severity": "Low",
+        "check": "X11 forwarding disabled",
+        "passed": false
+      }
+    ],
+    "score": 29,
+    "label": "SSH (before)"
+  },
+  {
+    "kind": "sshd",
+    "file": "samples/sshd_config_hardened",
+    "results": [
+      {
+        "id": "SSH-1",
+        "severity": "Critical",
+        "check": "Empty passwords are not permitted",
+        "passed": true
+      },
+      {
+        "id": "SSH-2",
+        "severity": "High",
+        "check": "Root login is disabled",
+        "passed": true
+      },
+      {
+        "id": "SSH-3",
+        "severity": "High",
+        "check": "Password authentication disabled (keys only)",
+        "passed": true
+      },
+      {
+        "id": "SSH-4",
+        "severity": "Medium",
+        "check": "MaxAuthTries <= 4",
+        "passed": true
+      },
+      {
+        "id": "SSH-5",
+        "severity": "Low",
+        "check": "LoginGraceTime <= 60 seconds",
+        "passed": true
+      },
+      {
+        "id": "SSH-6",
+        "severity": "Low",
+        "check": "X11 forwarding disabled",
+        "passed": true
+      }
+    ],
+    "score": 100,
+    "label": "SSH (after)"
+  },
+  {
+    "kind": "password_policy",
+    "file": "samples/password_policy_weak.conf",
+    "results": [
+      {
+        "id": "PWD-1",
+        "severity": "High",
+        "check": "Minimum length >= 12",
+        "passed": false
+      },
+      {
+        "id": "PWD-2",
+        "severity": "High",
+        "check": "Account lockout after <= 5 failures",
+        "passed": false
+      },
+      {
+        "id": "PWD-3",
+        "severity": "Critical",
+        "check": "MFA required for admin accounts",
+        "passed": false
+      },
+      {
+        "id": "PWD-4",
+        "severity": "Medium",
+        "check": "Maximum password age <= 90 days",
+        "passed": false
+      },
+      {
+        "id": "PWD-5",
+        "severity": "Medium",
+        "check": "Complexity enforced",
+        "passed": false
+      },
+      {
+        "id": "PWD-6",
+        "severity": "Low",
+        "check": "Password history >= 5",
+        "passed": false
+      }
+    ],
+    "score": 0,
+    "label": "Password policy (before)"
+  },
+  {
+    "kind": "password_policy",
+    "file": "samples/password_policy_hardened.conf",
+    "results": [
+      {
+        "id": "PWD-1",
+        "severity": "High",
+        "check": "Minimum length >= 12",
+        "passed": true
+      },
+      {
+        "id": "PWD-2",
+        "severity": "High",
+        "check": "Account lockout after <= 5 failures",
+        "passed": true
+      },
+      {
+        "id": "PWD-3",
+        "severity": "Critical",
+        "check": "MFA required for admin accounts",
+        "passed": true
+      },
+      {
+        "id": "PWD-4",
+        "severity": "Medium",
+        "check": "Maximum password age <= 90 days",
+        "passed": true
+      },
+      {
+        "id": "PWD-5",
+        "severity": "Medium",
+        "check": "Complexity enforced",
+        "passed": true
+      },
+      {
+        "id": "PWD-6",
+        "severity": "Low",
+        "check": "Password history >= 5",
+        "passed": true
+      }
+    ],
+    "score": 100,
+    "label": "Password policy (after)"
+  },
+  {
+    "kind": "firewall",
+    "file": "samples/firewall_weak.rules",
+    "results": [
+      {
+        "id": "FW-1",
+        "severity": "Critical",
+        "check": "Default inbound policy is DENY",
+        "passed": false
+      },
+      {
+        "id": "FW-2",
+        "severity": "Critical",
+        "check": "No ALLOW-any rule on all ports",
+        "passed": false
+      },
+      {
+        "id": "FW-3",
+        "severity": "High",
+        "check": "Admin ports not open to the internet",
+        "passed": false
+      },
+      {
+        "id": "FW-4",
+        "severity": "Medium",
+        "check": "Default outbound policy is DENY (egress filtering)",
+        "passed": false
+      },
+      {
+        "id": "FW-5",
+        "severity": "Medium",
+        "check": "Firewall logging enabled",
+        "passed": false
+      }
+    ],
+    "score": 0,
+    "label": "Firewall (before)"
+  },
+  {
+    "kind": "firewall",
+    "file": "samples/firewall_hardened.rules",
+    "results": [
+      {
+        "id": "FW-1",
+        "severity": "Critical",
+        "check": "Default inbound policy is DENY",
+        "passed": true
+      },
+      {
+        "id": "FW-2",
+        "severity": "Critical",
+        "check": "No ALLOW-any rule on all ports",
+        "passed": true
+      },
+      {
+        "id": "FW-3",
+        "severity": "High",
+        "check": "Admin ports not open to the internet",
+        "passed": true
+      },
+      {
+        "id": "FW-4",
+        "severity": "Medium",
+        "check": "Default outbound policy is DENY (egress filtering)",
+        "passed": true
+      },
+      {
+        "id": "FW-5",
+        "severity": "Medium",
+        "check": "Firewall logging enabled",
+        "passed": true
+      }
+    ],
+    "score": 100,
+    "label": "Firewall (after)"
+  }
+]
